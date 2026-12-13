@@ -68,6 +68,12 @@ If you're setting this up manually—or pointing an AI coding agent at this repo
 
 ---
 
+## Assets & Credits
+
+I do not own the wallpapers, Pokémon sprites/GIFs, icons, fonts, or third-party themes included in this repository—all rights belong to their respective creators and copyright holders. I've included them here solely as part of my personal desktop backup; if you are an original creator and want anything credited differently or removed, please reach out to me by email and I will take care of it right away.
+
+---
+
 ## Author
 
 - **Himanshu Gunwant**
