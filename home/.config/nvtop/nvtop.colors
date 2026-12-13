@@ -1,0 +1,53 @@
+# NVTOP Color Configuration Template
+# Format: color_name = RGB_HEX_VALUE
+# Colors must be specified as 6-digit hex values without # prefix
+
+# Background colors
+background = #0a0f0e
+selected_bg = #131b19
+header_bg = #1e2825
+
+# Text colors
+text = #dde8e3
+selected_text = #9dd1c2
+header_text = #a2aea9
+inactive_text = #6d7874
+
+# GPU utilization colors (gradient from low to high)
+gpu_util_low = #94f2d1
+gpu_util_med = #d6fae1
+gpu_util_high = #c5b542
+
+# Memory usage colors
+memory_low = #a1eedc
+memory_med = #72d8cf
+memory_high = #56cecd
+
+# Temperature colors (cool to hot)
+temp_cool = #94f2d1
+temp_warm = #d6fae1
+temp_hot = #c5b542
+
+# Power usage colors
+power_low = #94f2d1
+power_med = #a9daac
+power_high = #c6c177
+
+# Process list colors
+process_normal = #dde8e3
+process_highlight = #9dd1c2
+process_killed = #c5b542
+
+# Border and separator colors
+border = #6d7874
+separator = #404a47
+
+# Chart and graph colors
+chart_line = #b6ebfc
+chart_fill = #131b19
+
+# Status indicators
+status_ok = #94f2d1
+status_warning = #d6fae1
+status_error = #c5b542
+status_info = #56cecd

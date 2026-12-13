@@ -1,0 +1,9 @@
+set auto-size on
+set hour-24 off
+
+style active-bg blue
+style colon-bg magenta
+style date blue
+
+style inactive-bg clear
+style background clear

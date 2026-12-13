@@ -1,0 +1,21 @@
+# Local OS / editor junk
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+*~
+
+# Never commit caches, runtime state, or build artifacts
+*.zwc
+__pycache__/
+build/
+.cache/
+
+# Never commit secrets, session data, or private keys
+*.key
+*.crt
+*.pem
+.passwd
+.tokens
+sessionData/
+Crashpad/

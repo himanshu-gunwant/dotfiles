@@ -1,0 +1,5 @@
+ESP_PATH="/boot"
+KERNEL_CMDLINE[default]+="quiet nowatchdog splash rw rootflags=subvol=/@ root=UUID=__ROOT_UUID__"
+BOOT_ORDER="*, *lts, *fallback, Snapshots"
+ENABLE_ENROLL_LIMINE_CONFIG=yes
+KERNEL_CMDLINE["linux-cachyos"]="quiet nowatchdog splash rw rootflags=subvol=/@ root=UUID=__ROOT_UUID__ acpi_backlight=native"

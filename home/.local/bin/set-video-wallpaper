@@ -1,0 +1,44 @@
+#!/usr/bin/env bash
+# set-video-wallpaper: Sets an animated video wallpaper for Caelestia using mpvpaper
+
+if [ -z "$1" ]; then
+    echo "Usage: set-video-wallpaper <path_to_video>"
+    exit 1
+fi
+
+VIDEO_PATH=$(realpath "$1")
+if [ ! -f "$VIDEO_PATH" ]; then
+    echo "Error: File not found: $1"
+    exit 1
+fi
+
+# Ensure cache directory exists
+CACHE_DIR="$HOME/.cache/caelestia-video-wallpaper"
+mkdir -p "$CACHE_DIR"
+
+# 1. Extract a frame for Caelestia to generate colors
+FRAME_PATH="$CACHE_DIR/frame.png"
+echo "Extracting frame for color generation..."
+# Extract 1 frame at 00:00:00
+ffmpeg -y -i "$VIDEO_PATH" -vframes 1 -q:v 2 "$FRAME_PATH" > /dev/null 2>&1
+
+if [ ! -f "$FRAME_PATH" ]; then
+    echo "Error: Failed to extract frame from video. Please ensure ffmpeg is installed and the video is valid."
+    exit 1
+fi
+
+# 2. Set the frame using Caelestia's wallpaper utility to theme the system
+echo "Applying Caelestia theme..."
+caelestia wallpaper -f "$FRAME_PATH"
+
+# 3. Save the video path so it can be restored on boot
+echo "$VIDEO_PATH" > "$CACHE_DIR/current_video"
+
+# 4. Launch or restart mpvpaper
+echo "Starting mpvpaper..."
+killall mpvpaper > /dev/null 2>&1
+
+# Launch mpvpaper using setsid so it detaches properly from the script
+setsid mpvpaper -o "no-audio --loop-playlist --hwdec=auto" -p '*' "$VIDEO_PATH" > /dev/null 2>&1 &
+
+echo "Video wallpaper set successfully!"

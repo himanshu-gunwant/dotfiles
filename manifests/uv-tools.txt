@@ -1,0 +1,4 @@
+hyprmod v0.4.0
+- hyprmod
+hypruse v0.15.2
+- hypruse

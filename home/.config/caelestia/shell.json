@@ -1,0 +1,37 @@
+{
+    "appearance": {
+        "transparency": {
+            "enabled": true
+        }
+    },
+    "dashboard": {
+        "resourceUpdateInterval": 1000
+    },
+    "general": {
+        "apps": {
+            "terminal": [
+                "kitty"
+            ]
+        }
+    },
+    "launcher": {
+        "showOnHover": true
+    },
+    "services": {
+        "audioIncrement": 0.05,
+        "defaultPlayer": "Mozilla firefox",
+        "gpuType": "Auto",
+        "smartScheme": true,
+        "visualiserBars": 60,
+        "weatherLocation": ""
+    },
+    "sidebar": {
+        "enabled": true
+    },
+    "utilities": {
+        "maxToasts": 3,
+        "toasts": {
+            "nowPlaying": false
+        }
+    }
+}

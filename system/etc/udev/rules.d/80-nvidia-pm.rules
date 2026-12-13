@@ -1,0 +1,4 @@
+# Enable runtime PM for NVIDIA VGA controller
+ACTION=="add", SUBSYSTEM=="pci", ATTR{vendor}=="0x10de", ATTR{class}=="0x030000", ATTR{power/control}="auto"
+# Enable runtime PM for NVIDIA Audio controller (if present)
+ACTION=="add", SUBSYSTEM=="pci", ATTR{vendor}=="0x10de", ATTR{class}=="0x040300", ATTR{power/control}="auto"
