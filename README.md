@@ -8,15 +8,9 @@ I keep everything structured cleanly here so I can either restore my setup mysel
 
 ## Screenshots
 
-> Drop screenshots into `assets/screenshots/` and they will render right here.
-
-| Desktop & Caelestia Shell | Kitty + Fastfetch |
+| Desktop & Caelestia Shell | Kitty + Fastfetch + Pokémon Sprite |
 | :---: | :---: |
 | ![Desktop Overview](assets/screenshots/desktop.png) | ![Terminal & Kitty](assets/screenshots/terminal.png) |
-
-| Launcher / Wallpaper Picker | Lockscreen / Greeter |
-| :---: | :---: |
-| ![Launcher & Wallpapers](assets/screenshots/launcher.png) | ![Lockscreen](assets/screenshots/lockscreen.png) |
 
 ---
 
